@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Validate Indian Company CIN and LLPIN numbers instantly.">
+    <title>CIN Checker | FileSure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">File<span>Sure</span></div>
+        <div class="nav-label">CIN & LLPIN VALIDATOR</div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="eyebrow">COMPANY INTELLIGENCE TOOL</span>
+
+            <h1>Know what a company<br>number <span>means.</span></h1>
+
+            <p class="subtitle">
+                Validate Indian Company CINs and LLPINs.
+                Get company details, state, incorporation year
+                and listing status in seconds.
+            </p>
+        </section>
+
+        <section class="checker-card">
+
+            <div class="section-heading">
+                <h2>Enter identification numbers</h2>
+                <span class="input-hint">One number per line</span>
+            </div>
+
+            <textarea
+                id="cinInput"
+                placeholder="L17110MH1973PLC019786&#10;AAA1234&#10;Enter your CIN or LLPIN..."
+            ></textarea>
+
+            <div class="input-footer">
+                <span id="inputCount">0 entries</span>
+                <button id="clearBtn" type="button">Clear all</button>
+            </div>
+
+            <button id="checkBtn" type="button">
+                Check numbers →
+            </button>
+
+            <div id="results" aria-live="polite"></div>
+
+        </section>
+
+        <footer>
+            <p>Built with care for businesses and professionals.</p>
+            <span>Powered by FileSure</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
